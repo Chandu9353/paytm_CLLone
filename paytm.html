@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0px ;
+            padding: 0px;
+            box-sizing: border-box;
+            
+        }
+        body{
+            background-color:#cde5fa;
+            
+        }
+        nav{
+            background-color:white;
+            padding: 10px;
+
+
+        }
+        .nav-links a{
+            text-decoration: none;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 23px;
+            text-align: center;
+            position: relative;
+            top: 17px;
+            left: 70px;
+
+
+        }
+
+        
+        .one{
+            color:#155acd;
+
+        }
+        .two{
+            color: #4ebcff;
+        }
+        .square{
+            height:40px;
+            width: 120px;
+            position: absolute;
+            top: 30px;
+            left: 1200px;
+            background-color:#6958a5;
+            border-radius: 22%;
+        }
+        .circle{
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            background-color:rgb(0, 195, 255);
+            position: absolute;
+            top: 0px;
+            left: 1px;
+        }
+        .options a{
+            font-size: 20px;
+            position: relative;
+            top: -10px;
+            left: 250px;
+            color: black;
+            font-size: 17px;
+            font-family: arial;
+            
+             
+        }
+        .options{
+            display:flex;
+            gap: 30px;
+            list-style: none;
+        }
+        
+        footer{
+            background-color: blue;
+            padding: 7px;
+            position: relative;
+            top: 275px;
+            left: 0px;
+        }
+        img{
+            height: 25px;
+            width: 25px;
+            border-radius: 50%;
+            position: relative;
+            top: 7px;
+            left: 7px;
+        }
+        .foot{
+            background-color: #1e9bf9;
+            padding: 7px;
+            position: relative;
+            top: 275px;
+            left: 0px;
+        }
+        .square>p{
+            color:white;
+        
+            position: relative;
+            top: 10px;
+            left: 45px;
+            font-size: 18px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+        .upi{
+            height: 20px;
+            width: 50px;
+            border-radius: 0px;
+            top: 20px;
+            left: 70px;
+        }
+        .box1{
+            height: 250px;
+            width: 1040px;
+            border-radius: 10px;
+            background-color: white;
+            position: relative;
+            top: 10px;
+            left: 70px;
+            
+        }
+        .box1>h1{
+            text-align: center;
+        }
+
+        .box2 {
+            height: 170px;
+            width: 150px;
+            background-color: white;
+            border-radius: 20px;
+            position: relative;
+            top: 10px;
+            left: 20px;  
+            display: inline-block;
+        }
+        .box2>img{
+            height:50px;
+            width: 50px;
+            border-radius: 0px;
+            position: relative;
+            top: 30px;
+            left: 45px;
+            text-align: center;
+            
+        }
+        .box2 p{
+            text-align: center;
+            position: relative;
+            top: 50px;
+            left: 0px;
+            background-color: white;
+        }
+        
+        
+        .box3{
+            height: 170px;
+            width: 150px;
+            background-color: white;
+            border-radius: 20px;
+            position: absolute;
+            top: 50px;
+            left: 190px;  
+        }
+        .box3>img{
+            height:50px;
+            width: 50px;
+            border-radius: 0px;
+            position: relative;
+            top: 30px;
+            left: 45px;
+            text-align: center;
+        }
+        .box3 p{
+            text-align: center;
+            position: relative;
+            top: 50px;
+            left: 0px;
+            background-color: white;
+        }
+        .box4{
+            height: 170px;
+            width: 150px;
+            background-color: white;
+            border-radius: 20px;
+            position: absolute;
+            top: 50px;
+            left: 360px;  
+        }
+        .box4>img{
+            height:50px;
+            width: 50px;
+            border-radius: 0px;
+            position: relative;
+            top: 30px;
+            left: 45px;
+            text-align: center;
+
+        }
+        .box4 p{
+            text-align: center;
+            position: relative;
+            top: 50px;
+            left: 0px;
+            background-color: white;
+        }
+        .box5{
+            height: 170px;
+            width: 150px;
+            background-color: white;
+            border-radius: 20px;
+            position: absolute;
+            top: 50px;
+            left: 530px;  
+
+        }
+        .box5>img{
+            height:50px;
+            width: 50px;
+            border-radius: 0px;
+            position: relative;
+            top: 30px;
+            left: 45px;
+            text-align: center;
+
+        }
+        .box5 p{
+            text-align: center;
+            position: relative;
+            top: 50px;
+            left: 0px;
+            background-color: white;
+        }
+        .box6{
+            height: 170px;
+            width: 150px;
+            background-color:white;
+            border-radius: 20px;
+            position: absolute;
+            top: 50px;
+            left: 700px;  
+
+
+        }
+        .box6>img{
+            height:50px;
+            width: 50px;
+            border-radius: 0px;
+            position: relative;
+            top: 30px;
+            left: 45px;
+            text-align: center;
+
+
+        }
+        .box6 p{
+            text-align: center;
+            position: relative;
+            top: 50px;
+            left: 0px;
+            background-color: white;
+        }
+        .box7{
+            height: 170px;
+            width: 150px;
+            background-color:white;
+            border-radius: 20px;
+            position: absolute;
+            top: 50px;
+            left: 870px;  
+
+        }
+        .box7>img{
+            height:50px;
+            width: 50px;
+            border-radius: 0px;
+            position: relative;
+            top: 30px;
+            left: 45px;
+            text-align: center;
+        }
+        .box7 p{
+            text-align: center;
+            position: relative;
+            top: 50px;
+            left: 0px;
+            background-color: white;
+
+        }
+        .screen-short1>img{
+            height:250px;
+            width: 220px;
+            border-radius: 10px;
+            position: absolute;
+            top:0rem;
+            left: 66rem;
+        
+        }
+        #cashback{
+            height: 5rem;
+            width: 40rem;
+            border-radius: 10px;
+            background-color: white;
+            position: relative;
+            top: 33px;
+            left: 70px;
+        }
+        #box8{
+            height: 2rem;
+            width: 10rem;
+            border-radius: 30px;
+            border: 2px solid black;
+            position: absolute;
+            top: 22px;
+            left: 29rem;
+            padding: 5px 5px;
+        }
+        #paynow{
+            height: 5rem;
+            width: 38rem;
+            border-radius: 10px;
+            background-color:white;
+            position: absolute;
+            top: 2px;
+            left: 41rem;
+
+        }
+        #pay{
+            height: 2rem;
+            width: 8rem;
+            border-radius: 20px;
+            border:2px solid black;
+            position: absolute;
+            top:1.5rem;
+            left: 27rem;
+            padding: 5px 5px;
+        }
+        #cashback>img{
+            height: 50px;
+            width: 50px;
+            border-radius: 10px;
+            position: relative;
+            top: 15px;
+            left: 5px;
+        }
+        #cashback p{
+            text-align: center;
+            padding: 5px 5px;
+            position: absolute;
+            top: 13px;
+            left: 8rem;
+            font-size: 1.3rem;
+        }
+        #paynow>img{
+            height: 50px;
+            width: 50px;
+            border-radius: 10px;
+
+            position: relative;
+            top: 15px;
+            left: 10px;
+        }
+        #paynow p{
+            text-align: center;
+            padding: 5px 5px;
+            position: absolute;
+            top: 13px;
+            left: 8rem;
+            font-size: 1.3rem;
+        }
+        .screenshort img{
+            height: 9rem;
+            width: 25rem;
+            border-radius: 10px;
+            position: relative;
+            top: 70px;
+            left: 70px;
+            display:inline-block;
+
+        }
+        .expense img{
+            height: 9rem;
+            width: 25rem;
+            border-radius: 10px;
+            position: absolute;
+            top: 30rem;
+            left: 31rem;
+            display: inline-block;
+            
+
+
+        }
+        .math img{
+            height: 9rem;
+            width:25rem;
+            border-radius: 10px;
+            position: absolute;
+            top: 30rem;
+            left: 58rem;
+ 
+        }
+        .travel{
+            height: 20rem;
+            width:79rem;
+            border-radius: 20px;
+            background-color:white;
+            position: relative;
+            top: 5rem;
+            left: 59px;
+
+        }
+
+        .pay{
+            color:blue ;
+            text-decoration: none;
+        }
+        .tm{
+            color: aqua;
+            text-decoration: none;
+        }
+        .travel>h1{
+            text-align: right;
+            position: relative;
+            top: 4rem;
+            left: -2rem;
+            
+
+        }
+        .lists{
+            list-style: none;
+            display: flex
+
+        }
+        .plane img{
+            height: 4rem;
+            width: 5rem;
+            border-radius: 0px;
+            position: relative;
+            top: -1rem;
+            left: 2rem;
+
+            
+        }
+        .bus img{
+            height: 4rem;
+            width: 5rem;
+            border-radius: 0px;
+            position: relative;
+            top: -1rem;
+            left: 4rem;
+
+        }
+        .trains img{
+            height: 4rem;
+            width: 5rem;
+            border-radius: 0px;
+            position: relative;
+            top: -1rem;
+            left: 5.6rem;
+
+        }
+        .int-flights img{
+            height: 4rem;
+            width: 5rem;
+            border-radius: 0px;
+            position: relative;
+            top: -1rem;
+            left: 7.3rem;
+
+        }
+        #search{
+            height: 11.5rem;
+            width:75rem;
+            border-radius: 10px;
+            position: relative;
+            top: 1rem;
+            left:2rem;
+        }
+        .account{
+            height:40rem;
+            width: 78rem;
+            border-radius: 20px;
+            background-color:white;
+            position: relative;
+            top: 6.5rem;
+            left: 4.3rem;
+
+
+        }
+        .one1{
+            color:#155acd;
+
+        }
+        .two2{
+            color: #4ebcff; ;
+        }
+        .account a{
+            text-decoration: none;
+            position: relative;
+            top: 8rem;
+            left: 8rem;
+        }
+        .account img{
+            height: 33px;
+            width: 40px;
+            border-radius: 0px;
+            position: relative;
+            top: 8.5rem;
+            left: 8rem;
+            
+        }.account h2{
+            font-size: 3rem;
+            position: relative;
+            top: 8rem;
+            left:8rem;
+        }
+        .amnt>img{
+            height: 33rem;
+            width: 35rem;
+            border-radius: 0px;
+            position: absolute;
+            top: 4rem;
+            left: 40rem;
+
+
+        }
+        .appstore img{
+            height: 5rem;
+            width: 20rem;
+            position: relative;
+            top: 2rem;
+            left: 2rem;
+
+        }
+        #learnmore{
+            height: 60px;
+            width: 78rem;
+            border-radius: 20px;
+            background-color: #1e9bf9;
+            position: relative;
+            top: 8rem;
+            left: 4.5rem;
+        
+        }
+        #learnmore img{
+            height: 3rem;
+            width: 3rem;
+            border-radius: 50%;
+            position: relative;
+            top: -1.3rem;
+            left: 0.2rem;
+        
+        
+
+        }
+        #learn{
+            height: 2rem;
+            width: 8rem;
+            border-radius: 30px;
+            position: relative;
+            top: -4rem;
+            left: 69rem;
+            border: 2px solid black;
+            text-align: center;
+            padding: 2px 2px 3px;
+            
+        }
+        #learn a{
+            text-decoration: none;
+
+        }
+        #learnmore>h2{
+            text-align: center;
+            font-size: 1.5rem;
+            color: aliceblue;
+            position: relative;
+            top: 1rem;
+            left: -1rem;
+            text-decoration: none;  
+        }
+        .credit-cards{
+            height: 50rem;
+            width: 38rem;
+            background-color:#ebf2f9;
+            border-radius: 10px;
+            position: relative;
+            top: 10rem;
+            left: 4rem;
+
+        }
+        .credit-cards>img{
+            height: 5rem;
+            width: 10rem;
+            border-radius: 0px;
+            position: relative;
+            top: 3rem;
+            left: 2rem;
+
+        }
+        .credit-cards p{
+            font-size: 3rem;
+            position: relative;
+            top: 5rem;
+            left: 3rem;
+        }
+        .cards{
+            color: #4ebcff;
+        }
+        .credit-cards h3{
+            position: relative;
+            top: 5rem;
+            left: 3rem;
+        }
+        .apply{
+            height: 2rem;
+            width: 6.6rem;
+            border-radius: 20px;
+            border: 2px solid black;
+            position: relative;
+            top: 6rem;
+            left: 3rem;
+            padding: 2.5px;
+            
+        }
+        .apply>a{
+            text-decoration: none;
+        }
+        #banks{
+            height: 3rem;
+            width: 8rem;
+            border-radius: 0px;
+            position: relative;
+            top: 3.7rem;
+            left: 10rem;
+            
+        }
+        #atm{
+            height: 25rem;
+            width: 38rem;
+            border-radius: 0px;
+            position: relative;
+            top:5rem;
+            left: 0px;
+        }
+        #super-market{
+            height: 51rem;
+            width: 39rem;
+            border-radius: 10px;
+            position: absolute;
+            top:0.1rem;
+            left: 39rem;
+            background-color: #ebf2f9;
+
+        }
+        #super-market>img{
+            height: 5rem;
+            width: 8rem;
+            border-radius: 0px;
+            position: relative;
+            top: 3rem;
+            left: 1rem;
+        }
+        .getit{
+            height: 2rem;
+            width:7rem;
+            border-radius: 2rem;
+            border: 2px solid black;
+            position: relative;
+            top: 6.5rem;
+            left: 3rem;
+            padding: 3px 2px;
+        }
+        .fam>img{
+            height: 27rem;
+            width: 39rem;
+            border-radius: 0%;
+            position: relative;
+            top: 7rem;
+            left: 0.01rem;
+        }
+        .invest{
+            height: 40rem;
+            width: 78rem;
+            border-radius: 2%;
+            background-color: white;
+            position: relative;
+            top: 13rem;
+            left: 4rem;
+        }
+        .invest>img{
+            height: 5rem;
+            width: 10rem;
+            border-radius: 0%;
+            position: relative;
+            top: 3rem;
+            left: 5rem;
+
+        }
+        .invest h2{
+            position: relative;
+            top: 4rem;
+            left: 5rem;
+            font-size: 2rem;
+        }
+        .invest h1{
+            position: relative;
+            top: 5rem;
+            left:5rem ;
+            font-size: 3rem;
+        }
+        .invest p{
+            position: relative;
+            top: 6rem;
+            left: 5rem;
+            font-size: 1.3rem;
+        }
+        .mtf{
+            height: 2rem;
+            width: 11rem;
+            border-radius: 30px;
+            border: 2px solid #241457;
+            position: relative;
+            top: 7rem;
+            left: 5rem;
+            padding: 7px 1px;
+            background-color: #241457;
+        }
+        .mtf>a{
+            text-decoration: none;
+            color: white;
+            
+        }
+        .invest h5{
+            position: relative;
+            top: 8rem;
+            left: 5rem;
+            font-size: 0.8rem;
+        }
+        .number>img{
+            height: 40rem;
+            width: 36rem;
+            border-radius: 0px;
+            position: relative;
+            top: -28rem;
+            left: 42rem;
+        }
+        .business{
+            height: 50rem;
+            width: 65rem;
+            border-radius: 10px;
+            background-color: white;
+            position: relative;
+            top: 15rem;
+            left: 4rem;
+        }
+        .business>img{
+            height: 6rem;
+            width: 12rem;
+            border-radius: 0px;
+            position: relative;
+            top: 9rem;
+            left: 5rem;
+
+        }
+        .business p{
+            position: relative;
+            top: 9rem;
+            left: 5rem;
+            font-size: 3rem;
+        }
+        .more{
+            height: 2rem;
+            width: 7rem;
+            border-radius: 30px;
+            border:#241457;
+            position: relative;
+            top: 10rem;
+            left: 5rem;
+            padding: 7px 1px;
+            background-color: #241457;
+            
+        }
+        .more>a{
+            color: white;
+            text-decoration: none;
+        }
+        .overview>img{
+            height: 50rem;
+            width: 44rem;
+            border-radius: 0%;
+            position: relative;
+            top: -21.3rem;
+            left: 35rem;
+
+        }
+        .last{
+            height:46rem;
+            width: 90rem;
+            border-radius: 0rem;
+            background-color: white;
+            position: relative;
+            top: 17rem;
+            left: 0rem;
+        }
+        .relations{
+            position: relative;
+            top: 1rem;
+            left: 2rem;
+        }
+        .relations a{
+            text-decoration: none;
+        }
+        .relations h6{
+            position: relative;
+            top: 3rem;
+            left: 0rem;
+            font-size: 0.9rem;
+
+        }
+        .websites {
+            display: flex;
+            float: right;
+            position: relative;
+            top: 3rem;
+            left: -20rem;
+        }
+        .websites>img{
+            height:5rem;
+            width: 12rem;
+            border-radius: 0rem;
+            position: relative;
+            top: -2rem;
+            
+        }
+
+
+
+        
+        
+        
+
+    </style>
+</head>
+<body>
+    <nav class="nav-links">
+        <h1><a href="https://paytm.com/" class="one">Pay</a><a href="https://paytm.com/" class="two">tm❤️</a><img src="upi.png" alt="" class="upi"></h1>
+        <ul class="options">
+            <li><a href=""><strong>Recharge & Bills</strong></a></li>
+            <li><a href=""><b>Tiket Booking</b></a></li>
+            <li><a href=""><b>Payment & Service</b></a></li>
+            <li><a href=""><b>Paytm for Business</b></a></li>
+            <li><a href=""><b>Company</b></a></li>
+            <li><a href=""><b> &#x2B73;Download app</b></a></li>
+        </ul>
+        <div class="square"><p>sign In</p>
+            <div class="circle">
+                <img src="login image.png" alt="logo">
+            </div>
+
+        </div>
+    </nav>
+        <div class="box1"> 
+
+            <h1>Recharges & Bill Payments</h1>
+            <div class="box2">
+                <img src="recharge.png" alt="mbl">
+                <p>Mobile <br>Recharge / Bill</p>
+                </div>
+                <div class="box3">
+                    <img src="batry.png" alt="">
+                    <p>Electricity Bill</p>
+
+                </div>
+                <div class="box4">
+                    <img src="car.png" alt="">
+                    <p>FAS Tag <br>Recharge</p>
+
+                </div>
+                <div class="box5">
+                    <img src="network.png" alt="">
+                    <p>DTH <br>Recharge</p>
+                </div>
+                <div class="box6">
+                    <img src="emi.png" alt="">
+                    <p>Loan Emi <br>Payment</p>
+                </div>
+                <div class="box7">
+                    <img src="view all.png" alt="">
+                    <p>View All <br>Products</p>
+                </div>
+        
+        <div class="screen-short1">
+            <img src="screen short.png" alt="screenshort">
+        </div> 
+        </div>
+        <div id="cashback">
+            <img src="cashback.png" alt=""><p><b>Do Mobile Recharge</b> and win ₹100 <br> cashback.Promo:TAKEITALL</p>
+            <div id="box8">Recharge Now &#8594</div>
+            <div id="paynow">
+                <img src="broad band recharge.png" alt=""><p><b>Broadband Recharge</b><br> Bill due? Pay now & get rewarded</p>
+                <div id="pay"> Pay Now &#8594</div>
+            </div>
+        </div>
+    
+            <ul>
+                <li class="screenshort"><a href="#"><img src="swipe.png" alt=""></a></li>
+                <li class="expense"><a href=""><img src="expense.png" alt=""></a></li>
+                <li class="math"><a href=""><img src="math.png" alt=""></a></li>
+                
+            </ul>
+            <div class="travel">
+                <h1><a href="" class="pay">Pay</a><a href="" class="tm" >tm</a>travel</h1>
+
+                 <ul class="lists">
+                    <li class="plane"><a href="#"><img src="plane.png" alt=""></a></li>
+                    <li class="bus"><a href=""><img src="bus.png" alt=""></a></li>
+                    <li class="trains"><a href=""><img src="trains.png" alt=""></a></li>
+                    <li class="int-flights"><a href=""><img src="int.flights.png" alt=""></a></li>
+                 </ul>
+                 <img src="search.png" alt="" id="search">
+            </div>
+            <div class="account">
+                 <h1><a href="https://paytm.com/" class="one1">Pay</a><a href="https://paytm.com/" class="two2">tm❤️</a><img src="upi.png" alt="" class="three3"></h1>
+
+                 <h2><b>Pay anyone directly <br> from your</b><b style="color: #4ebcff;">bank <br> account</b></h2>
+                 <p style="font-size: 1.3rem; position:relative; top: 8rem; left: 8rem;"><b>Pay anyone, everywhere. Make contactless & secure <br> payments in-stores or online using Paytm UPI or <br> Directly from your Bank Account. Plus, send & <br> receive money from anyone.</b></p>
+                 <div class="amnt">
+                    <img src="paid sucfly.png" alt="amnt">
+
+                 </div>
+                 <div class="appstore">
+                    <a href=""><img src="appstore.png" alt=""></a>
+                 </div>
+            </div>
+            <div id="learnmore"><h2>24*7 trusted customer support to assist and help you in every step of your journey</h2>
+                <a href=""><img src="paytm logo1.png" alt="paytmlogo" >
+                </a>
+                <p id="learn"><a href="">Learn More &#8594</a></p>
+
+            </div>
+            <div class="credit-cards">
+                <img src="credit.png" alt="">
+                <p><b>One destination for <br><p class="cards">Credit Cards</p></b></p><br>
+                <h3>Paytm HDFC, SBI Card & Axis Bank Credit Card with <br>assured Cashback and incredible offers.</h3>
+                <div class="apply"><a href="">Apply Now &#8594</a></div>
+                <img src="banks.png" alt="bank" id="banks"><br>
+                <img src="atm.png" alt="" id="atm">
+                 
+                <div id="super-market">
+                    <img src="insurence.png" alt="">
+                    <p><b>Insurance ka <p style="color: #4ebcff;">Super Market</p></b></p>
+                    <p style="font-size: 1.3rem;"><b>A Smart, Simple & Transparent Platform to Explore & <br> Purchase Insurance.</b></p>
+                    <div class="getit"><a href="" style="text-decoration: none;">Get It Now  &#8594</a>
+                    </div>
+                    <div class="fam">
+                        <img src="family.png" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <div class="invest">
+                <img src="paytm money.png" alt="">
+                <h2><b>Switch to Paytm Money. <br>Pay Less, Trade More.</b></h2>
+                <h1 style="color: #4ebcff;"><b>Margin Trading Facility <br> (MTF) at 7.99%* p.a.</b></h1>
+                <p>Get up to 4X Buying Power on 1200+ Stocks at Low <br>Interest Rates with Margin Trading Facility by Paytm <br> Money.</p>
+                <div class="mtf"><a href="">Invest With MTF &#8594</a></div>
+                <h5>Investment in securities market are subject to market risks, read all the related documents carefully <br> before investing. The securities are quoted as an example and not as a recommendation. Margin Funding  <br>as subject to the provisions of SEBI Circular CIR/MRD/DP/54/2017 dated June 13, 2017, and the terms and <br> conditions mentioned in rights and obligations statement issued by the Paytm Money Limited. For detailed <br> disclaimer please visit: <a href="https://www.paytmmoney.com">https://www.paytmmoney.com</a></h5>
+                <div class="number">
+                    <img src="paytm.png" alt="">
+                </div>
+            </div>
+            
+            <div class="business">
+                <img src="paytm business.png" alt="">
+                <p><b>Accept payments <br><p style="color: #4ebcff;">online & offline</p></b></p><br>
+                <p style="font-size: 1.5rem;" >Millions of small & big businesses use Paytm to <br> accept payments anywhere any time with a wide <br> range of solutions for all kind of merchants</p>
+                <div class="more"><a href="">Learn More &#8594</a></div>
+                <div class="overview">
+                    <img src="overview.png" alt="">
+                </div>
+
+            </div>
+            <div class="last">
+                <div class="relations"><br><br>
+                <p><a href=""><b>+</b> Investor Relations_______________________________________________________________________________________________________________________________</a> </p><br><br>
+                <p><a href=""><b>+</b> More about Paytm____________________________________________________________________________________________________________________________________</a></p><br><br>
+
+                <p> <a href=""><b>+</b> Company_____________________________________________________________________________________________________________________</a></p><br><br>
+
+
+                <p><a href=""><b>+</b> career_____________________________________________________________________________________________________________________________________</a></p><br><br>
+
+                <p><a href=""><b>+</b> Recharge & Pay bills______________________________________________________________________________________________________________</a></p><br><br>
+
+                <p> <a href=""><b>+</b> Pay Loan EMI, Insurance Premiums & Education Fee________________________________________________________</a></p><br><br>
+
+                <p><a href=""><b>+</b> Book Travel & Entertainment__________________________________________________________________________________________________</a></p><br><br>
+
+                <p><a href=""><b>+</b> Investments & Miscellaneous______________________________________________________________________________________________________</a></p><br><br>
+
+                <p><a href=""><b>+</b> Loans and Credit Cards_________________________________________________________________________________________________________________</a></p><br><br>
+
+                <p><a href=""><b>+</b> Financial Tools & Calculators__________________________________________________________________________________________________________</a></p><br><br>
+
+                <p><b>_______________________________________________________________________________________________________________________________________________________</b></p>
+                <h6>© 2025 Paytm</h6>
+                <ul class="websites">Follow Us <img src="websites.png" alt="">
+                    <li><a href=""></a></li>
+                    <li><a href=""></a></li>
+                    <li><a href=""></a></li>
+                    <li><a href=""></a></li>
+                    <li><a href=""></a></li>
+                </ul>
+                </div>
+            </div>
+
+
+    
+         
+
+            
+        
+    
+    <footer> 
+    </footer>
+     <footer class="foot"></footer>
+
+
+    
+</body>
+</html>
